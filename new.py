@@ -1,0 +1,5 @@
+print("Hello World")
+print("I have no idea what i am doing")
+print("Hello World")
+print("Hello World")
+print("hello my name is aman")  
